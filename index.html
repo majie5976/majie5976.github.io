@@ -15,4 +15,40 @@ body{background:white;color:#152a49}main{background:#eef3fb}figure{border-radius
 <div class=row><b>2025 – 2026</b><span>Postdoctoral Researcher · Cancer Genomics<i>Guangzhou Institute of Biomedicine and Health, Chinese Academy of Sciences</i></span></div>
 <div class=row><b>2022 – 2024</b><span>Postdoctoral Researcher · Evolutionary Genomics<i>College of Life Sciences, Shaanxi Normal University</i></span></div>
 <div class=row><b>2017 – 2022</b><span>PhD in Zoology and Entomology<i>Shaanxi Normal University, China</i></span></div></section>
-<footer id=contact><h2>Get in touch</h2>For research questions and collaborations, email me at<br><a href="mailto:muhammad@gibh.ac.cn">muhammad@gibh.ac.cn ↗</a></footer></html>
+<section id="projects" hidden><small>Research projects</small><div class="grid"></div></section><footer id=contact><h2>Get in touch</h2>For research questions and collaborations, email me at<br><a href="mailto:muhammad@gibh.ac.cn">muhammad@gibh.ac.cn ↗</a></footer>
+<script>
+const q=s=>document.querySelector(s);
+function el(tag,value){let n=document.createElement(tag);n.textContent=value||'';return n}
+function upload(path){return /^\/?uploads\//.test(path||'')&&!path.includes('..')?'/'+path.replace(/^\//,''):null}
+function render(p){
+ document.title=p.name+' | Academic profile';
+ q('.brand').lastChild.textContent=p.name;
+ q('article small').textContent=p.role;
+ let parts=p.name.trim().split(' '),last=parts.pop();
+ q('h1').replaceChildren(parts.join(' '),el('br'),last+' ',el('em',p.degree));
+ q('article p').textContent=p.bio;
+ q('footer a').textContent=p.email+' ↗';q('footer a').href='mailto:'+p.email;
+ q('figure img').alt=p.name;
+ if(upload(p.photo))q('figure img').src=upload(p.photo);
+ if(upload(p.cv))q('[download]').href=upload(p.cv);
+ q('#career p').textContent=p.skills;q('#research h2').textContent=p.researchTitle;
+ for(let key of ['research','projects']){
+ let box=q('#'+key+' .grid');box.replaceChildren();
+ for(let item of p[key]||[]){let div=el('div');div.append(el('b',item.topic),el('h3',item.title),el('p',item.description));box.append(div)}
+ q('#'+key).hidden=!box.children.length;
+ }
+ for(let key of ['career','publications']){
+ const parent=q('#'+key);
+ parent.querySelectorAll('.row').forEach(n=>n.remove());
+ for(let item of p[key]||[]){
+ const link=/^https?:\/\//i.test(item.link||'');
+ let row=el(link?'a':'div'),title=el('span',item.title);
+ row.className='row';title.append(el('i',item.journal));
+ row.append(el('b',item.year),title);
+ if(link){row.href=item.link;row.target='_blank';row.rel='noopener';row.append(el('strong','↗'))}
+ parent.append(row)
+ }}
+ q('input').dispatchEvent(new Event('input'))
+}
+if(location.protocol!=='file:')fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(console.error)
+</script></html>

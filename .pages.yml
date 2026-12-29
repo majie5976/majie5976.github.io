@@ -1,0 +1,112 @@
+media: uploads
+content:
+- name: profile
+  label: Academic profile
+  type: file
+  path: profile.json
+  format: json
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: degree
+    label: Degree
+    type: string
+    required: true
+  - name: role
+    label: Role
+    type: string
+    required: true
+  - name: bio
+    label: Bio
+    type: text
+    required: true
+  - name: email
+    label: Email
+    type: string
+    required: true
+  - name: photo
+    label: Portrait
+    type: image
+    required: false
+  - name: cv
+    label: Public CV (PDF)
+    type: file
+    required: false
+  - name: researchTitle
+    label: Research heading
+    type: string
+    required: true
+  - name: research
+    label: Research
+    type: object
+    list: true
+    fields:
+    - name: topic
+      label: Topic
+      type: string
+      required: true
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Description
+      type: text
+      required: true
+  - name: projects
+    label: Projects
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Description
+      type: text
+      required: true
+  - name: skills
+    label: Skills
+    type: text
+    required: true
+  - name: career
+    label: Career
+    type: object
+    list: true
+    fields:
+    - name: year
+      label: Year or date range
+      type: string
+      required: true
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: journal
+      label: Institution
+      type: string
+      required: true
+  - name: publications
+    label: Published articles only
+    type: object
+    list: true
+    fields:
+    - name: year
+      label: Year or date range
+      type: string
+      required: true
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: journal
+      label: Journal
+      type: string
+      required: true
+    - name: link
+      label: Article URL
+      type: string
+      required: true

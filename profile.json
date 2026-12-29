@@ -1,0 +1,126 @@
+{
+  "name": "Muhammad Majid",
+  "degree": "PhD",
+  "role": "Computational biologist",
+  "bio": "I study how transposable elements shape genome evolution in insects and change gene expression in cancer cells.",
+  "email": "muhammad@gibh.ac.cn",
+  "photo": "",
+  "cv": "",
+  "researchTitle": "How repetitive DNA shapes genomes",
+  "research": [
+    {
+      "topic": "01 / Cancer genomics",
+      "title": "Responses to treatment",
+      "description": "How do cancer cells respond to therapeutic stress? I use RNA sequencing to track changes in the activity of transposable elements."
+    },
+    {
+      "topic": "02 / Transcriptomics",
+      "title": "Hybrid RNA molecules",
+      "description": "Some RNA molecules contain sequences from both a gene and a transposable element. I study where these sequences join and how their abundance changes."
+    },
+    {
+      "topic": "03 / Evolution",
+      "title": "Genome size in insects",
+      "description": "I compare grasshoppers and their relatives to investigate why some species accumulate more copies of repetitive DNA than others."
+    }
+  ],
+  "projects": [],
+  "skills": "RNA sequencing · Repeat annotation · Comparative genomics · RepeatMasker · RepeatExplorer · RepeatModeler2 · EDTA · IQ-TREE · Python · Linux",
+  "career": [
+    {
+      "year": "2025 – 2026",
+      "title": "Postdoctoral Researcher · Cancer Genomics",
+      "journal": "Guangzhou Institute of Biomedicine and Health, Chinese Academy of Sciences"
+    },
+    {
+      "year": "2022 – 2024",
+      "title": "Postdoctoral Researcher · Evolutionary Genomics",
+      "journal": "College of Life Sciences, Shaanxi Normal University"
+    },
+    {
+      "year": "2017 – 2022",
+      "title": "PhD in Zoology and Entomology",
+      "journal": "Shaanxi Normal University, China"
+    }
+  ],
+  "publications": [
+    {
+      "year": "2026",
+      "title": "Therapeutic Stress-Induced Remodeling of Transposable Elements and TE-Gene Chimeras in KYSE150 Esophageal Squamous Cell Carcinoma Cells",
+      "journal": "International Journal of Molecular Sciences",
+      "link": "https://doi.org/10.3390/ijms27083471"
+    },
+    {
+      "year": "2026",
+      "title": "Apigenin Inhibits the Growth of Esophageal Squamous Cell Carcinoma (ESCC) Cells by Harnessing the Expression of MicroRNAs",
+      "journal": "Biomolecules",
+      "link": "https://doi.org/10.3390/biom16030366"
+    },
+    {
+      "year": "2026",
+      "title": "An Integrated Cellular Computational Pipeline Decodes Luteolin to Design Possible Allosteric CDK1/CYCLIN B1 Inhibitors That Overcome Breast Cancer Stemness",
+      "journal": "Pharmaceuticals",
+      "link": "https://doi.org/10.3390/ph19071048"
+    },
+    {
+      "year": "2026",
+      "title": "Harnessing MSC‑derived exosomes to modulate the pathophysiology of ASD: Recent advances and therapeutic implications",
+      "journal": "International Journal of Molecular Medicine",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/?term=Harnessing%20MSC%E2%80%91derived%20exosomes%20to%20modulate%20the%20pathophysiology%20of%20ASD%3A%20Recent%20advances%20and%20therapeutic%20implications"
+    },
+    {
+      "year": "2024",
+      "title": "Evolutionary Dynamics of Satellite DNA Repeats across the Tettigoniidae Family: Insights from Genomic Analysis",
+      "journal": "Biomolecules",
+      "link": "https://doi.org/10.3390/biom14080915"
+    },
+    {
+      "year": "2024",
+      "title": "Transcriptional Dynamics and Tissue-Specific Expression Patterns of Transposable Elements in Orthopteran Insects",
+      "journal": "Gene",
+      "link": "https://doi.org/10.1016/j.gene.2024.149090"
+    },
+    {
+      "year": "2024",
+      "title": "Comprehensive analysis of the Xya riparia genome uncovers the dominance of DNA transposons, LTR/Gypsy elements, and their evolutionary dynamics",
+      "journal": "BMC Genomics",
+      "link": "https://doi.org/10.1186/s12864-024-10596-5"
+    },
+    {
+      "year": "2024",
+      "title": "Orthoptera-TElib: a library of Orthoptera transposable elements for TE annotation",
+      "journal": "Mobile DNA",
+      "link": "https://doi.org/10.1186/s13100-024-00316-x"
+    },
+    {
+      "year": "2022",
+      "title": "Satellitome Analysis and Transposable Elements Comparison in Geographically Distant Populations of Spodoptera frugiperda",
+      "journal": "Life",
+      "link": "https://doi.org/10.3390/life12040521"
+    },
+    {
+      "year": "2022",
+      "title": "Transposable element expansion and low-level piRNA silencing in grasshoppers may cause genome gigantism",
+      "journal": "BMC Biology",
+      "link": "https://doi.org/10.1186/s12915-022-01441-w"
+    },
+    {
+      "year": "2022",
+      "title": "A Chromosome-Level Genome Assembly of the Pygmy Mole Cricket Xya riparia",
+      "journal": "Genome Biology and Evolution",
+      "link": "https://doi.org/10.1093/gbe/evac001"
+    },
+    {
+      "year": "2021",
+      "title": "Comparative Analysis of Transposable Elements in Genus Calliptamus Grasshoppers Revealed That Satellite DNA Contributes to Genome Size Variation",
+      "journal": "Insects",
+      "link": "https://doi.org/10.3390/insects12090837"
+    },
+    {
+      "year": "2020",
+      "title": "Evolutionary rates of and selective constraints on the mitochondrial genomes of Orthoptera insects with different wing types",
+      "journal": "Molecular Phylogenetics and Evolution",
+      "link": "https://doi.org/10.1016/j.ympev.2020.106734"
+    }
+  ]
+}
