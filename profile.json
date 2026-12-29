@@ -2,11 +2,9 @@
   "name": "Muhammad Majid",
   "degree": "PhD",
   "role": "Computational biologist",
-  "bio": "I study how transposable elements shape genome evolution in insects and change gene expression in cancer cells.",
+  "bio": "My research focuses on understanding how transposable elements reshape the regulatory and transcriptional landscape of cancer. By integrating multi-omics, single-cell sequencing and computational genomics, I aim to uncover the mechanisms linking repetitive DNA to tumour evolution, metastatic progression, immune regulation and therapeutic resistance, with the ultimate goal of identifying clinically relevant biomarkers and therapeutic targets.",
   "email": "muhammad@gibh.ac.cn",
-  "photo": "",
-  "cv": "",
-  "researchTitle": "How repetitive DNA shapes genomes",
+  "researchTitle": "Transposable Elements in Cancer Genomics, Metastasis and Precision Oncology",
   "research": [
     {
       "topic": "01 / Cancer genomics",
@@ -24,7 +22,6 @@
       "description": "I compare grasshoppers and their relatives to investigate why some species accumulate more copies of repetitive DNA than others."
     }
   ],
-  "projects": [],
   "skills": "RNA sequencing · Repeat annotation · Comparative genomics · RepeatMasker · RepeatExplorer · RepeatModeler2 · EDTA · IQ-TREE · Python · Linux",
   "career": [
     {
